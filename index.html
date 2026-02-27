@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab Report Intelligence</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Upload Interface -->
+  <div class="container" id="uploadPage">
+    <h1>LAB REPORT INTELLIGENCE</h1>
+
+    <label for="file-upload" class="custom-file-upload">
+      Click here to upload PDF/Image
+    </label>
+    <input id="file-upload" type="file" accept=".pdf,image/*" />
+
+    <select id="language">
+      <option value="en-US">ENGLISH</option>
+      <option value="hi-IN">HINDI</option>
+      <option value="te-IN">TELUGU</option>
+      <option value="ta-IN">TAMIL</option>
+      <option value="kn-IN">KANNADA</option>
+    </select>
+
+    <div class="voice-toggle">
+      <label>🔊 Voice Output</label>
+      <input type="checkbox" id="voiceToggle">
+    </div>
+
+    <button onclick="goToAnalysis()">Submit</button>
+  </div>
+
+  <!-- Analysis Interface -->
+  <div class="container hidden" id="analysisPage">
+    <h2>Lab Report Analysis</h2>
+    <div id="results"></div>
+    <button onclick="goBack()">⬅ Back</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
